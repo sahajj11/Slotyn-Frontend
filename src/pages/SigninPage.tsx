@@ -44,7 +44,7 @@ const SigninPage = () => {
           <div className="bg-indigo-600 p-2 rounded-xl text-white shadow-lg shadow-indigo-100">
             <Calendar size={24} strokeWidth={3} />
           </div>
-          <span className="text-2xl font-black tracking-tighter uppercase text-slate-900">Slot</span>
+          <span className="text-2xl font-black tracking-tighter uppercase text-slate-900">Slotyn</span>
         </Link>
 
         <div className="relative z-10">
@@ -58,9 +58,7 @@ const SigninPage = () => {
         </div>
 
         <div className="relative z-10 flex items-center gap-4 text-xs font-bold text-slate-400 uppercase tracking-widest">
-          <span>Final Year Project</span>
-          <div className="h-1 w-1 rounded-full bg-slate-300" />
-          <span>MERN + Prisma Stack</span>
+        
         </div>
       </div>
 
@@ -81,7 +79,7 @@ const SigninPage = () => {
         <div className="w-full max-w-md">
           <div className="mb-10 text-center lg:text-left">
             <h2 className="text-3xl font-black text-slate-900 mb-2">Sign In</h2>
-            <p className="text-slate-500 font-medium">Continue your journey with Slot.</p>
+            <p className="text-slate-500 font-medium">Continue your journey with Slotyn.</p>
           </div>
 
           <form className="space-y-6" onSubmit={handleSubmit(onSubmit)}>

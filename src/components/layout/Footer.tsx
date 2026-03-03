@@ -1,5 +1,5 @@
 
-import { Calendar, Github, Twitter, Linkedin, Mail, ArrowUpRight, Database, Cloud } from 'lucide-react';
+import { Calendar, Github, Twitter, Linkedin, Mail, ArrowUpRight} from 'lucide-react';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -21,7 +21,7 @@ const Footer = () => {
               <div className="h-12 w-12 bg-indigo-600 rounded-[1.25rem] flex items-center justify-center shadow-2xl shadow-indigo-200">
                 <Calendar className="text-white w-6 h-6" strokeWidth={2.5} />
               </div>
-              <span className="text-2xl font-black tracking-tighter text-slate-900 uppercase">Slot</span>
+              <span className="text-2xl font-black tracking-tighter text-slate-900 uppercase">Slotyn</span>
             </div>
             
             <p className="text-lg text-slate-500 font-medium leading-relaxed max-w-sm mb-10">
@@ -82,20 +82,11 @@ const Footer = () => {
 
         {/* --- Bottom Meta Bar --- */}
         <div className="pt-12 border-t border-slate-100 flex flex-col md:flex-row justify-between items-center gap-10">
-          <div className="flex flex-wrap justify-center gap-8">
-            <div className="flex items-center gap-2">
-              <Database size={14} className="text-indigo-600" />
-              <span className="text-[10px] font-black text-slate-400 uppercase tracking-widest">Supabase PostgreSQL</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <Cloud size={14} className="text-indigo-600" />
-              <span className="text-[10px] font-black text-slate-400 uppercase tracking-widest">Render Infrastructure</span>
-            </div>
-          </div>
+         
 
           <div className="flex flex-col items-center md:items-end gap-2">
             <p className="text-[10px] font-black text-slate-300 uppercase tracking-[0.4em]">
-              © {currentYear} SLOT PLATFORM • MERN + PRISMA
+              © {currentYear} SLOTYN PLATFORM 
             </p>
             <div className="h-0.5 w-full bg-gradient-to-r from-transparent via-indigo-100 to-transparent opacity-50" />
           </div>

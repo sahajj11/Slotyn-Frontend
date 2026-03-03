@@ -38,7 +38,7 @@ export const Navbar = () => {
             <Calendar className="text-white w-5 h-5" strokeWidth={3} />
           </div>
           <span className="text-xl font-black tracking-tighter uppercase text-slate-900">
-            Slot
+            Slotyn
           </span>
         </div>
 
