@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { ArrowRight } from 'lucide-react';
 
 // Using high-quality logo URLs for a "Product" feel

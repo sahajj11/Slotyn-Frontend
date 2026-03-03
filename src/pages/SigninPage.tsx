@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { Link } from '@tanstack/react-router';
 import { Calendar, ArrowRight, Github, Mail, Lock, AlertCircle, ChevronLeft } from 'lucide-react';
 import { useForm } from 'react-hook-form';

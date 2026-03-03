@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { Calendar, Github, Twitter, Linkedin, Mail, ArrowUpRight, Database, Cloud } from 'lucide-react';
 
 const Footer = () => {
